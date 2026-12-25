@@ -1,5 +1,3 @@
-
-
 \<div align="center">
 
 \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Hey+There!+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=28\&duration=3000\&pause=1000\&color=00E5FF\&center=true\&vCenter=true\&width=650\&lines=Hey+There!+I)'m+Manish+%F0%9F%91%8B;AI+%26+Machine+Learning+Enthusiast;Python+%7C+Java+%7C+Web+Development;Welcome+To+My+GitHub+Profile!" />
